@@ -1,6 +1,37 @@
 #include <stdio.h>
 
+void program(int i);
+int checkprime(int pr);
+char* isPrime(int i);
+
+int main(){
+		// TODO: create a storage solution for the primes
+		int numPrimesToCheck = 256;
+		program(numPrimesToCheck);
+		return 0;
+}
+
+
+void program(int max){
+		printf("Number\tIs it prime?\n");
+		for(int i = 0; i < max; i++)
+				printf("%i\t%s\n", i, isPrime(i));
+}
+
+char* isPrime(int i){
+		if(checkprime(i) == -1)
+				return "error";
+		else if (checkprime(i) == 0)
+				return "no";
+		else if (checkprime(i) == 1)
+				return "yes";
+		return "somehow";
+}
+
 int checkprime(int pr){
+		// TODO: implement the sieve of erasthenes here
+
+
 		// returns the numbers that the number is divisible by...
 		// maybe by taking the number and figuring out if it modulos by itself by some number?
 		// example - 6. 2 * 3 = 6
@@ -30,18 +61,4 @@ int checkprime(int pr){
 		// check each number in the sieve % by the passed number
 		//
 		//
-}
-char* isPrime(int i){
-		return "yes";
-}
-int main(){
-		int top = 10;
-
-		printf("Number\tIs it Prime?\n");
-
-		for(int i = 0; i < top; i++){
-			printf("%i\t%s\n", i, isPrime(i));
-		}
-
-		return 0;
 }

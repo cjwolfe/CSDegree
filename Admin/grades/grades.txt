@@ -1,0 +1,51 @@
+# grades
+
+# 	 | Points Earned | Points Total
+	
+Homework 15.00	0–50	
+
+	
+	
+Homework 49.00	0–50	
+
+	
+	
+Homework 35.00	0–50	 
+	
+	
+Homework 33.00	0–50	 
+	
+	
+Exam 97.00	0–100	
+
+	
+	
+Homework 16.00	0–50	
+
+	
+	
+Homework 37.00	0–50	
+
+	
+	
+Homework 40.00	0–50	 
+	
+	
+Homework 0.00	0–50	
+
+	
+	
+Exam 79.00	0–100	
+
+	
+	
+Homework 0.00	0–50	 
+	
+	
+Homework -	0–50	 
+	
+	
+Exam 145.00	0–150	 
+	
+	
+Exam 195.00	0–200
